@@ -10,8 +10,7 @@ const footerLinks = [
   { text: 'Documentation', href: '/docs' },
   { text: 'GitHub', href: 'https://github.com/newstack-cloud/lo1' },
   { text: 'npm', href: 'https://www.npmjs.com/package/@lo1/cli' },
-  { text: 'Celerity', href: 'https://celerity.dev' },
-  { text: 'Bluelink', href: 'https://bluelink.dev' },
+  { text: 'NewStack', href: 'https://www.newstack.cloud' },
   { text: 'Privacy', href: '/privacy' },
 ];
 
@@ -22,7 +21,7 @@ function Footer() {
         <div>
           <p className="mb-1 font-mono text-sm font-semibold">lo1</p>
           <p className="text-xs">
-            Part of the Celerity ecosystem. Apache-2.0 licensed.
+            Made by NewStack. Apache-2.0 licensed.
             <br />
             Copyright © {new Date().getFullYear()} The lo1 authors.
           </p>

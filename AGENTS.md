@@ -54,8 +54,8 @@ shallow clone drops them.
 - **lo1:** the CLI, configuration and plugin pages document lo1's `@lo1/cli`, the `lo1.yaml`
   schema and its plugins (no plugin-authoring guide yet). The landing showcase and quick start
   mirror lo1's `examples/shop` and its CLI output ([README.md](README.md)). A change in lo1
-  updates the pages here once it's on lo1's `main`. The Celerity plugin page describes a plugin
-  that isn't usable yet, and says so.
+  updates the pages here once it's on lo1's `main`. The AWS and Postgres plugins aren't
+  released yet, and the plugins page and landing section say so; update both when one ships.
 - **`lo1.yaml` schema:** copied unchanged from lo1's `packages/sdk/schemas/`, never edited
   here; `schema-sync.yml` checks it. Its `$id`, `https://lo1.dev/schemas/lo1.v1.schema.json`, is
   the URL the SDK's README tells users to point their editors at, so that path never moves.

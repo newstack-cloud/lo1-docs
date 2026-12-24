@@ -1,0 +1,63 @@
+---
+title: Plugins
+description: Add service types that know how to run and provision themselves.
+icon: Puzzle
+---
+
+The lo1 core handles config, dependency ordering, Compose, process and container runners, the proxy
+and logs. Plugins add what is specific to a framework, a cloud or a database.
+
+## In development
+
+<Callout type="warn">
+  These plugins aren't released yet, so you can't install them.
+</Callout>
+
+| Plugin   | What it will do                                                    |
+| -------- | ------------------------------------------------------------------ |
+| AWS      | Emulate the AWS services your system uses, on your own machine.    |
+| Postgres | Run migrations and load seed data into your local databases.       |
+
+Until then, lo1 can do both without a plugin. Run an emulator or a database from your
+[Compose file](/docs/configuration#workspace-fields), and your migration and seed scripts as
+[init tasks](/docs/configuration#init-tasks).
+
+## Using a plugin
+
+A plugin provides a service `type`. Register it in `lo1.yaml`, mapping the type name to an npm
+package name or to a path starting with `./` or `/`, which lo1 resolves against the workspace. The
+name the plugin reports must match its key under `plugins`:
+
+```yaml title="lo1.yaml"
+plugins:
+  worker: "./plugins/worker.js"
+
+services:
+  orders:
+    type: worker
+    path: ./services/orders
+    port: 8080
+```
+
+An npm package has to be installed alongside lo1, not only in the workspace. If you installed lo1 with
+`npm install -g`, install the plugin the same way.
+
+The built-in types are `service` and `app`; a service with any other type needs a plugin that
+provides it.
+
+## Writing your own
+
+A plugin is a JavaScript module whose default export is a function that returns the plugin. It can:
+
+- configure the container that runs each of its services
+- contribute Compose services for the infrastructure its services need
+- provision that infrastructure once it is healthy
+- load seed data
+- watch its services for changes, so a foreground `lo1 up` restarts them
+
+Most plugins need the first: without it, a service of the plugin's type starts only in `container`
+mode, with its own `containerImage` or `compose` file. The rest are optional. The
+[`@lo1/sdk` package](https://github.com/newstack-cloud/lo1/tree/main/packages/sdk) has the types and
+a working example.
+
+{/* TODO: add a "Writing a plugin" guide built on @lo1/sdk. */}

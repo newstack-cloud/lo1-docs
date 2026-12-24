@@ -21,7 +21,7 @@ export default function SignupForm({
     buttonText = 'Subscribe',
     className = '',
 }: {
-    source: 'lo1' | 'celerity' | 'bluelink';
+    source: 'lo1' | 'plugins';
     label: string;
     buttonText?: string;
     className?: string;

@@ -1,8 +1,8 @@
-import Ecosystem from '@/components/ecosystem';
 import Features from '@/components/features';
 import GetStarted from '@/components/get-started';
 import Hero from '@/components/hero';
 import HowItWorks from '@/components/how-it-works';
+import Plugins from '@/components/plugins';
 import Showcase from '@/components/showcase';
 
 export default function HomePage() {
@@ -12,7 +12,7 @@ export default function HomePage() {
       <Showcase />
       <Features />
       <HowItWorks />
-      <Ecosystem />
+      <Plugins />
       <GetStarted />
     </main>
   );

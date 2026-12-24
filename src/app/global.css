@@ -8,10 +8,7 @@ html.dark {
   scroll-behavior: smooth !important;
 }
 
-/*
- * lo1 brand accent. Teal keeps lo1 visually distinct from Celerity (indigo)
- * while sitting comfortably next to it in the ecosystem section.
- */
+/* lo1 brand accent. */
 :root {
   --ui-color: #0d9488;
   --ui-color-soft: #5eead4;

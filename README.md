@@ -2,7 +2,7 @@
 
 The website for [lo1](https://github.com/newstack-cloud/lo1): a landing page and documentation, served at https://lo1.dev.
 
-Built with Next.js and [Fumadocs](https://fumadocs.dev), using the same setup as the Celerity and Bluelink docs sites, and exported as a static site to GitHub Pages.
+Built with Next.js and [Fumadocs](https://fumadocs.dev), and exported as a static site to GitHub Pages.
 
 ## Development
 
@@ -18,7 +18,7 @@ Open http://localhost:3000.
 | Path                     | Contents                                                        |
 | ------------------------ | --------------------------------------------------------------- |
 | `src/app/(home)`         | Landing page and its layout.                                    |
-| `src/components`         | Landing page sections: hero, showcase, features, ecosystem, …   |
+| `src/components`         | Landing page sections: hero, showcase, features, plugins, …     |
 | `content/docs`           | Documentation pages (MDX). Navigation order is in `meta.json`.  |
 | `src/lib/layout.shared.tsx` | Nav links shared by the landing page and docs.               |
 
