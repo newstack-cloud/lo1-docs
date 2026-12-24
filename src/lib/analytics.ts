@@ -3,7 +3,7 @@
  * Plausible dashboard to show up there. Event names carry the variant
  * (`Signup lo1`) because custom properties need a higher Plausible plan.
  */
-export type AnalyticsEvent = 'Copy install command' | `Signup ${'lo1' | 'celerity' | 'bluelink'}`;
+export type AnalyticsEvent = 'Copy install command' | `Signup ${'lo1' | 'plugins'}`;
 
 declare global {
     interface Window {

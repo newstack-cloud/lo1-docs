@@ -8,7 +8,7 @@ export const metadata = createMetadata({
 });
 
 /** Keep in step with the site: update it when analytics or another service is added. */
-const UPDATED = '18 November 2026';
+const UPDATED = '24 December 2026';
 
 export default function PrivacyPage() {
     return (
@@ -46,8 +46,8 @@ export default function PrivacyPage() {
                     <h2 className="text-lg font-semibold text-fd-foreground">The mailing list</h2>
                     <p className="mt-2">
                         If you sign up, we store your email address, the date you signed up and which form you
-                        used, so we know whether you came for lo1 or Celerity. We use it only to send release
-                        announcements for lo1, Celerity and Bluelink. We don&apos;t share
+                        used, so we know whether you came for lo1 or its plugins. We use it only to send release
+                        announcements for lo1 and its plugins. We don&apos;t share
                         or sell it, and the emails have no open or click tracking.
                     </p>
                     <p className="mt-4">

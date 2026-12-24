@@ -10,7 +10,7 @@ export type Author = {
 export const authors = {
     'andre-sutherland': {
         name: 'Andre Sutherland',
-        bio: 'Andre founded NewStack to build a new generation of developer tools centred on portable building blocks.',
+        bio: 'Andre is the founder of NewStack, a software architecture and engineering company, and the creator of lo1.',
         linkedin: 'https://www.linkedin.com/in/andre-sutherland-679b9070/',
         image: '/assets/authors/andre-sutherland.jpg',
     },
